@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@theme {
+  /* Breakpoints */
+  --breakpoint-sm: 425px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+
+  /* Colors */
+  --color-brown: #53423e;
+  --color-lightBrown: #645550;
+  --color-darkBrown: #2c2523;
+  --color-black: #1e1917;
+  --color-white: #f1e1d9;
+  --color-cyan: #15d1e9;
+  --color-lightCyan: #88e5f0;
+  --color-darkCyan: #009fb3;
+  --color-orange: #fb9718;
+  --color-lightOrange: #fac27b;
+  --color-darkOrange: #d28422;
+  --color-grey: #626965;
+  --color-lightGrey: #978580;
+  --color-darkGrey: #3f4441;
+  --color-pink: #ffc0cb;
+  --color-purple: #1b0e25;
+  --color-morepurple: #0e0712;
+  --color-p: #330033;
+  --color-g: #e4b4cd;
+  --color-pp: #794e79;
+
+  /* Fonts */
+  --font-josefin: "Josefin Sans", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+
+  /* Shadows */
+  --shadow-cyanShadow: 0px 0px 20px 0px rgba(94, 206, 220, 0.5);
+  --shadow-cyanBigShadow: 10px 10px 1000px 500px rgba(94, 206, 220, 0.3);
+  --shadow-cyanMediumShadow: 10px 10px 200px 150px rgba(94, 206, 220, 0.5);
+  --shadow-pink: 0px 0px 20px 0px rgba(255, 192, 203, 0.5);
+  --shadow-pinkMedium: 10px 10px 200px 150px rgba(255, 192, 203, 0.3);
+}
+
+body {
+  @apply bg-purple text-white font-josefin;
+}
+
+html, body {
+  overflow-x: hidden;
+}
